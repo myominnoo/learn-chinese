@@ -138,3 +138,5 @@ kbd { font: 500 .7rem var(--sans); margin-left: 8px; padding: 1px 6px; border: 1
 .fc-empty { text-align: center; padding: 40px 24px; }
 .fc-empty h3 { margin: 0 0 8px; font: 700 1.3rem var(--serif); }
 @media (max-width: 560px) { kbd { display: none; } }
+
+.note { margin: 0; padding: 10px 14px; border-radius: 10px; background: var(--accent-soft); color: var(--ink); font-size: .9rem; }

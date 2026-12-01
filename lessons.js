@@ -2,13 +2,15 @@
 const PODCAST = {
   name: "每天中文 Chinese Daily Podcast",
   episode: "#56 地道地问候健康: How to Ask About Health in Chinese Like a Native",
-  level: "HSK 1-3",
+  level: "HSK 1-5",
+  blog: "https://chinesedailypodcast.blogspot.com/",
   url: "https://chinesedailypodcast.blogspot.com/2025/10/podcast-56.html"
 };
 const LESSONS = [
   {
     id: 1,
     title: "Health Greetings: Core Words",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["大家好，欢迎收听。", "Dàjiā hǎo, huānyíng shōutīng.", "Hello everyone, welcome to listen."],
@@ -53,6 +55,7 @@ const LESSONS = [
   {
     id: 2,
     title: "Food, Authenticity, and Caring Phrases",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["听说你生病了，现在好点儿了吗？", "Tīngshuō nǐ shēngbìng le, xiànzài hǎo diǎnr le ma?", "I heard you're sick. Feeling a bit better now?"],
@@ -96,6 +99,7 @@ const LESSONS = [
   {
     id: 3,
     title: "Caring for Elders and Staying Fit",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["夏天天气热，你们出门要注意防暑。", "Xiàtiān tiānqì rè, nǐmen chūmén yào zhùyì fángshǔ.", "It's hot in summer, take care to avoid heatstroke when you go out."],
@@ -139,6 +143,7 @@ const LESSONS = [
   {
     id: 4,
     title: "Everyday Greetings and Their Meaning",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["“你好吗？”这个句子有点太正式了，听起来有点距离感。", "“Nǐ hǎo ma?” zhège jùzi yǒudiǎn tài zhèngshì le, tīng qǐlái yǒudiǎn jùlí gǎn.", "“你好吗?” is a bit too formal and sounds distant."],
@@ -183,6 +188,7 @@ const LESSONS = [
   {
     id: 5,
     title: "Asking Elders and Sick Friends",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["奶奶，您最近身体怎么样？", "Nǎinai, nín zuìjìn shēntǐ zěnmeyàng?", "Grandma, how has your health been lately?"],
@@ -227,6 +233,7 @@ const LESSONS = [
   {
     id: 6,
     title: "Tradition vs Science in Health",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["她觉得人的身体要顺应自然，冬天就要保暖，夏天就要解暑。", "Tā juéde rén de shēntǐ yào shùnyìng zìrán, dōngtiān jiù yào bǎonuǎn, xiàtiān jiù yào jiěshǔ.", "She believes the body should follow nature: keep warm in winter, cool down in summer."],
@@ -270,6 +277,7 @@ const LESSONS = [
   {
     id: 7,
     title: "Balance and Big Ideas",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["这两种观念确实有不同，但我觉得它们并不矛盾。", "Zhè liǎng zhǒng guānniàn quèshí yǒu bùtóng, dàn wǒ juéde tāmen bìng bù máodùn.", "These two views really do differ, but I don't think they contradict each other."],
@@ -313,6 +321,7 @@ const LESSONS = [
   {
     id: 8,
     title: "Wrapping Up the Episode",
+    ep: "#56",
     source: "Podcast #56, 地道地问候健康",
     sentences: [
       ["大家好，欢迎收听新一期的《每天中文》。", "Dàjiā hǎo, huānyíng shōutīng xīn yì qī de 《Měitiān Zhōngwén》.", "Hello everyone, welcome to a new episode of 每天中文."],
@@ -352,6 +361,96 @@ const LESSONS = [
         hook: "Walking the same road through (通) again and again: it happens often (常).",
         ex: [["我通常七点起床。", "Wǒ tōngcháng qī diǎn qǐchuáng.", "I usually get up at seven."],
              ["他通常不吃早饭。", "Tā tōngcháng bù chī zǎofàn.", "He doesn't usually eat breakfast."]] }
+    ]
+  },
+  {
+    id: 9,
+    ep: "#134",
+    title: "Sleep, Stress, and Contentment",
+    source: "Podcast #134, Ancient Chinese Wisdom for Sleep & Stress",
+    sourceUrl: "https://chinesedailypodcast.blogspot.com/2026/11/podcast-134ancient-chinese-wisdom-for.html",
+    note: "Built from the vocabulary and sayings on the episode page. Full transcript lines are not added yet.",
+    sentences: [
+      ["房宽万间，卧榻三尺。", "Fáng kuān wàn jiān, wòtà sān chǐ.", "A house may have ten thousand rooms, but you only need a three-foot bed."],
+      ["良田万顷，日食一升。", "Liángtián wàn qǐng, rì shí yì shēng.", "Ten thousand mu of fields, yet you eat only one measure of rice a day."]
+    ],
+    words: [
+      { zh: "焦虑", py: "jiāolǜ", en: "anxious; anxiety",
+        tone: "1st + 4th: high flat, then drop.",
+        radical: "焦 = 隹 (bird) over 灬 (fire); 虑 has 心 (heart)",
+        hook: "A bird scorched (焦) by fire, and a heart (虑) that keeps turning things over: burning with worry.",
+        ex: [["我最近很焦虑。", "Wǒ zuìjìn hěn jiāolǜ.", "I've been very anxious lately."],
+             ["别太焦虑，慢慢来。", "Bié tài jiāolǜ, mànmàn lái.", "Don't be too anxious, take it slowly."]] },
+      { zh: "羡慕", py: "xiànmù", en: "to envy, to admire",
+        tone: "4th + 4th.",
+        radical: "羡 = 羊 (sheep) over 次; 慕 = 艹 + 日 + 大 + 小",
+        hook: "Drooling over (次) someone else's fine mutton (羊): you envy them.",
+        ex: [["我很羡慕你的新家。", "Wǒ hěn xiànmù nǐ de xīn jiā.", "I really envy your new home."],
+             ["大家都羡慕他。", "Dàjiā dōu xiànmù tā.", "Everyone envies him."]] },
+      { zh: "面子", py: "miànzi", en: "face, reputation, social prestige",
+        tone: "4th + neutral: a drop, then a light, quick second syllable.",
+        radical: "面 = face; 子 = child, used here as a noun suffix",
+        hook: "The face (面) you wear in front of others: how you look in their eyes.",
+        ex: [["他很爱面子。", "Tā hěn ài miànzi.", "He cares a lot about his image."],
+             ["这样做很有面子。", "Zhèyàng zuò hěn yǒu miànzi.", "Doing it this way looks impressive."]] },
+      { zh: "知足", py: "zhīzú", en: "to be content, to know you have enough",
+        tone: "1st + 2nd: high flat, then rise.",
+        radical: "知 = 矢 (arrow) + 口 (mouth); 足 = foot, also 'enough'",
+        hook: "Know (知) that your feet (足) are already on solid ground: you have enough.",
+        ex: [["他很知足。", "Tā hěn zhīzú.", "He is very content."],
+             ["知足的人更快乐。", "Zhīzú de rén gèng kuàilè.", "Content people are happier."]] },
+      { zh: "安心", py: "ānxīn", en: "peace of mind; to feel at ease",
+        tone: "1st + 1st: both high and flat.",
+        radical: "安 = 宀 (roof) + 女; 心 = heart",
+        hook: "A roof (宀) over you and a settled heart (心): you feel at ease.",
+        ex: [["听到这个消息，我就安心了。", "Tīngdào zhège xiāoxi, wǒ jiù ānxīn le.", "After hearing this news, I felt at ease."],
+             ["请你放心，安心睡吧。", "Qǐng nǐ fàngxīn, ānxīn shuì ba.", "Don't worry, sleep peacefully."]] }
+    ]
+  },
+  {
+    id: 10,
+    ep: "#134",
+    title: "Wisdom Sayings and Patterns",
+    source: "Podcast #134, Ancient Chinese Wisdom for Sleep & Stress",
+    sourceUrl: "https://chinesedailypodcast.blogspot.com/2026/11/podcast-134ancient-chinese-wisdom-for.html",
+    note: "Built from the vocabulary and sayings on the episode page. Full transcript lines are not added yet.",
+    sentences: [
+      ["知足常乐。", "Zhīzú chánglè.", "Contentment brings lasting happiness."],
+      ["千金难买心安。", "Qiān jīn nán mǎi xīn'ān.", "Peace of mind can't be bought with a thousand gold pieces."],
+      ["今天我想放下压力。", "Jīntiān wǒ xiǎng fàngxià yālì.", "Today I want to put down my stress."],
+      ["晚安。", "Wǎn'ān.", "Good night."]
+    ],
+    words: [
+      { zh: "治愈", py: "zhìyù", en: "to heal; soothing, comforting",
+        tone: "4th + 4th.",
+        radical: "治 has 氵 (water); 愈 has 心 (heart) below",
+        hook: "Water (氵) that eases the heart (心): healing.",
+        ex: [["这首歌很治愈。", "Zhè shǒu gē hěn zhìyù.", "This song is very soothing."],
+             ["温暖的声音能治愈人心。", "Wēnnuǎn de shēngyīn néng zhìyù rénxīn.", "A warm voice can heal the heart."]] },
+      { zh: "越……越……", py: "yuè... yuè...", en: "the more... the more...",
+        tone: "4th tone each time, a short firm drop.",
+        radical: "越 has 走 (walk)",
+        hook: "Each step you walk over (越) the line, the next one grows too: the more you go, the more it grows.",
+        ex: [["越想越睡不着。", "Yuè xiǎng yuè shuì bu zháo.", "The more I think, the less I can sleep."],
+             ["越学越有意思。", "Yuè xué yuè yǒu yìsi.", "The more I study, the more interesting it gets."]] },
+      { zh: "知足常乐", py: "zhīzú chánglè", en: "contentment brings lasting happiness",
+        tone: "1st, 2nd, 2nd, 4th. Note 乐 is lè (happy) here, not yuè (music).",
+        radical: "常 has 巾 (cloth); 乐 = happy",
+        hook: "Know you have enough (知足) and happiness (乐) stays often (常).",
+        ex: [["奶奶总说知足常乐。", "Nǎinai zǒng shuō zhīzú chánglè.", "Grandma always says contentment brings happiness."],
+             ["知足常乐，生活更轻松。", "Zhīzú chánglè, shēnghuó gèng qīngsōng.", "With contentment, life feels lighter."]] },
+      { zh: "千金难买心安", py: "qiān jīn nán mǎi xīn'ān", en: "peace of mind can't be bought with gold",
+        tone: "1st, 1st, 2nd, 3rd, 1st, 1st. 买 (3rd) followed by 心 (1st) stays low.",
+        radical: "金 = gold; 难 has 又; 买 = 乛 over 头",
+        hook: "A thousand (千) gold (金) is hard (难) to trade (买) for a settled heart (心安).",
+        ex: [["有时候，心安比钱重要。", "Yǒu shíhou, xīn'ān bǐ qián zhòngyào.", "Sometimes peace of mind matters more than money."],
+             ["千金难买心安，所以要早点休息。", "Qiān jīn nán mǎi xīn'ān, suǒyǐ yào zǎodiǎn xiūxi.", "Peace of mind can't be bought, so rest earlier."]] },
+      { zh: "房宽万间，卧榻三尺", py: "fáng kuān wàn jiān, wòtà sān chǐ", en: "a huge house, but you only need a small bed",
+        tone: "Say it in two halves of four syllables, pausing at the comma.",
+        radical: "宽 has 宀 (roof); 榻 has 木 (wood)",
+        hook: "Under a vast roof (宀) of ten thousand rooms you still sleep on one wooden (木) bed.",
+        ex: [["房宽万间，也只需要一张床。", "Fáng kuān wàn jiān, yě zhǐ xūyào yì zhāng chuáng.", "A house may have ten thousand rooms, but you only need one bed."],
+             ["他说房宽万间，卧榻三尺。", "Tā shuō fáng kuān wàn jiān, wòtà sān chǐ.", "He quoted: a house of ten thousand rooms, a bed of three feet."]] }
     ]
   }
 ];

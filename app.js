@@ -22,14 +22,15 @@ function line(zh, py, en) {
 /* ---------- Home ---------- */
 function home() {
   $("#level").textContent = `${PODCAST.level} · ${PODCAST.name}`;
-  $("#source").href = PODCAST.url;
-  $("#footSource").href = PODCAST.url;
-  $("#footSource").textContent = `${PODCAST.name}, ${PODCAST.episode}`;
+  $("#source").href = PODCAST.blog;
+  $("#source").textContent = "Podcast blog ↗";
+  $("#footSource").href = PODCAST.blog;
+  $("#footSource").textContent = PODCAST.name;
 
   $("#lessonGrid").innerHTML = LESSONS.map((l) => {
     const done = countKnown(l);
     return `<a class="lesson-card" href="lesson.html?id=${l.id}">
-      <span class="num">Lesson ${l.id}</span>
+      <span class="num">Lesson ${l.id} · Ep ${esc(l.ep || "")}</span>
       <h3>${esc(l.title)}</h3>
       <div class="chips">${l.words.map((w) => `<span class="chip ${known[w.zh] ? "done" : ""}">${esc(w.zh)}</span>`).join("")}</div>
       <div class="card-foot"><span>${done}/${l.words.length} words known</span><span class="go">Open →</span></div>
@@ -62,7 +63,8 @@ function lessonPage() {
   $("#lesson").innerHTML = `
     <p class="crumb">Lesson ${l.id} of ${LESSONS.length}</p>
     <h2 class="title">${esc(l.title)}</h2>
-    <p class="source">From <a href="${esc(PODCAST.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a></p>
+    <p class="source">From <a href="${esc(l.sourceUrl || PODCAST.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a></p>
+    ${l.note ? `<p class="note">${esc(l.note)}</p>` : ""}
 
     <h3 class="sec">Sentences</h3>
     ${l.sentences.map((s) => `<div class="card sentence">${line(...s)}</div>`).join("")}
