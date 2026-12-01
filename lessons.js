@@ -1,4 +1,10 @@
 // Add new lessons here. Each lesson: id, title, source, sentences[], words[]
+const PODCAST = {
+  name: "每天中文 Chinese Daily Podcast",
+  episode: "#56 地道地问候健康: How to Ask About Health in Chinese Like a Native",
+  level: "HSK 1-3",
+  url: "https://chinesedailypodcast.blogspot.com/2025/10/podcast-56.html"
+};
 const LESSONS = [
   {
     id: 1,
@@ -85,6 +91,49 @@ const LESSONS = [
         hook: "Help (帮) when someone is busy (忙): offer the hand that makes care real.",
         ex: [["你需要帮忙吗？", "Nǐ xūyào bāngmáng ma?", "Do you need help?"],
              ["需要我帮你买药吗？", "Xūyào wǒ bāng nǐ mǎi yào ma?", "Do you need me to buy medicine for you?"]] }
+    ]
+  },
+  {
+    id: 3,
+    title: "Caring for Elders and Staying Fit",
+    source: "Podcast #56, 地道地问候健康",
+    sentences: [
+      ["夏天天气热，你们出门要注意防暑。", "Xiàtiān tiānqì rè, nǐmen chūmén yào zhùyì fángshǔ.", "It's hot in summer, take care to avoid heatstroke when you go out."],
+      ["奶奶，您要注意保暖，多穿一点。", "Nǎinai, nín yào zhùyì bǎonuǎn, duō chuān yìdiǎn.", "Grandma, keep warm and wear a bit more."],
+      ["我更喜欢去健身房。", "Wǒ gèng xǐhuan qù jiànshēnfáng.", "I prefer going to the gym."],
+      ["关心不能只停留在口头上。", "Guānxīn bù néng zhǐ tíngliú zài kǒutóu shang.", "Care can't stay only at the level of words."]
+    ],
+    words: [
+      { zh: "感冒", py: "gǎnmào", en: "to catch a cold; a cold",
+        tone: "3rd + 4th: dip low, then drop.",
+        radical: "感 has 心 (heart) below; 冒 has 日 (sun) with a lid",
+        hook: "Something touches (感) you and covers your head (冒) like a heavy hat: you've caught a cold.",
+        ex: [["天冷了，小心感冒。", "Tiān lěng le, xiǎoxīn gǎnmào.", "It's cold, watch out for colds."],
+             ["我朋友感冒了。", "Wǒ péngyou gǎnmào le.", "My friend has a cold."]] },
+      { zh: "保暖", py: "bǎonuǎn", en: "to keep warm",
+        tone: "3rd + 3rd: the first becomes 2nd (báonuǎn).",
+        radical: "保 has 亻 (person); 暖 has 日 (sun)",
+        hook: "Protect (保) yourself with the sun's (日) warmth (暖).",
+        ex: [["冬天要注意保暖。", "Dōngtiān yào zhùyì bǎonuǎn.", "In winter, keep warm."],
+             ["这件外套很保暖。", "Zhè jiàn wàitào hěn bǎonuǎn.", "This coat is very warm."]] },
+      { zh: "防暑", py: "fángshǔ", en: "to prevent heatstroke",
+        tone: "2nd + 3rd: rise, then dip.",
+        radical: "防 has 阝 (mound); 暑 has 日 (sun)",
+        hook: "Build a wall (防) against the sun (日) in the heat (暑).",
+        ex: [["夏天出门要注意防暑。", "Xiàtiān chūmén yào zhùyì fángshǔ.", "In summer, take care against heatstroke when you go out."],
+             ["多喝水可以防暑。", "Duō hē shuǐ kěyǐ fángshǔ.", "Drinking more water helps prevent heatstroke."]] },
+      { zh: "健身", py: "jiànshēn", en: "to work out, fitness",
+        tone: "4th + 1st: drop, then high flat.",
+        radical: "健 has 亻 (person); 身 = body",
+        hook: "Make a person (亻) strong (建 sound) in the body (身).",
+        ex: [["他每天去健身房健身。", "Tā měitiān qù jiànshēnfáng jiànshēn.", "He works out at the gym every day."],
+             ["我喜欢科学健身。", "Wǒ xǐhuan kēxué jiànshēn.", "I like scientific fitness training."]] },
+      { zh: "孝顺", py: "xiàoshùn", en: "filial piety; to be dutiful to parents",
+        tone: "4th + 4th: two firm drops.",
+        radical: "孝 has 子 (child) under 耂 (old); 顺 has 页 (head)",
+        hook: "A child (子) carrying the old (耂), and following (顺) their wishes.",
+        ex: [["他对父母很孝顺。", "Tā duì fùmǔ hěn xiàoshùn.", "He is very devoted to his parents."],
+             ["关心长辈是一种孝顺。", "Guānxīn zhǎngbèi shì yì zhǒng xiàoshùn.", "Caring for elders is a form of filial piety."]] }
     ]
   }
 ];

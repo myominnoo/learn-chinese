@@ -3,22 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Learn Chinese</title>
+  <title>学中文 Learn Chinese</title>
+  <meta name="description" content="Lesson-by-lesson Chinese vocabulary from the Chinese Daily Podcast, with memory hooks and examples.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="top">
-    <h1>学中文 <span>Learn Chinese</span></h1>
-    <div class="controls">
-      <label><input type="checkbox" id="togglePinyin" checked> Pinyin</label>
-      <label><input type="checkbox" id="toggleEnglish" checked> English</label>
+<body data-page="home">
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="./">学中文</a>
+      <span class="brand-sub">Learn Chinese</span>
     </div>
   </header>
 
-  <div class="layout">
-    <nav id="lessonList" aria-label="Lessons"></nav>
-    <main id="lesson"></main>
-  </div>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow" id="level"></p>
+      <h1>Learn Chinese, one lesson at a time.</h1>
+      <p class="lede">Words and sentences from a real podcast, each with a tone tip, a memory hook and examples. Pick a lesson to start.</p>
+      <div class="hero-actions">
+        <a class="btn primary" id="continue" href="lesson.html?id=1">Start Lesson 1</a>
+        <a class="btn" id="source" href="#" target="_blank" rel="noopener">Source episode ↗</a>
+      </div>
+      <div class="progress" aria-label="Overall progress">
+        <div class="bar-track"><div class="bar-fill" id="overallFill"></div></div>
+        <span id="overallText"></span>
+      </div>
+    </section>
+
+    <section aria-labelledby="lessonsHead">
+      <h2 id="lessonsHead" class="section-title">Lessons</h2>
+      <div class="grid" id="lessonGrid"></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">Content adapted from <a id="footSource" href="#" target="_blank" rel="noopener"></a>. For personal study.</footer>
 
   <script src="lessons.js"></script>
   <script src="app.js"></script>
