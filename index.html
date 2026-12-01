@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn Chinese</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>学中文 <span>Learn Chinese</span></h1>
+    <div class="controls">
+      <label><input type="checkbox" id="togglePinyin" checked> Pinyin</label>
+      <label><input type="checkbox" id="toggleEnglish" checked> English</label>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav id="lessonList" aria-label="Lessons"></nav>
+    <main id="lesson"></main>
+  </div>
+
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
