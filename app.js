@@ -7,6 +7,14 @@ const store = {
 let known = store.get("known", {}); // { "关心": true }
 const countKnown = (l) => l.words.filter((w) => known[w.zh]).length;
 
+/* Spaced repetition: Leitner boxes. Box n is reviewed after INTERVALS[n] days. */
+const INTERVALS = [0, 1, 3, 7, 14, 30];
+const DAY = 86400000;
+let srs = store.get("srs", {}); // { "关心": { box: 2, due: 1735689600000 } }
+const allWords = () => LESSONS.flatMap((l) => l.words.map((w) => ({ ...w, lesson: l.id })));
+const isDue = (w) => !srs[w.zh] || srs[w.zh].due <= Date.now();
+const dueCount = () => allWords().filter(isDue).length;
+
 function line(zh, py, en) {
   return `<div class="zh">${esc(zh)}</div><div class="py">${esc(py)}</div><div class="en">${esc(en)}</div>`;
 }
@@ -32,6 +40,9 @@ function home() {
   const done = LESSONS.reduce((n, l) => n + countKnown(l), 0);
   $("#overallFill").style.width = `${total ? (done / total) * 100 : 0}%`;
   $("#overallText").textContent = `${done} of ${total} words known`;
+
+  const fc = $("#flashLink");
+  if (fc) fc.textContent = `Flashcards · ${dueCount()} due`;
 
   const next = LESSONS.find((l) => countKnown(l) < l.words.length);
   if (next && (done > 0)) {
@@ -121,4 +132,6 @@ $("#themeBtn").addEventListener("click", () => {
 mq.addEventListener("change", syncTheme);
 syncTheme();
 
-document.body.dataset.page === "home" ? home() : lessonPage();
+const page = document.body.dataset.page;
+if (page === "home") home();
+else if (page === "lesson") lessonPage();
