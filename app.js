@@ -100,4 +100,25 @@ function lessonPage() {
   apply();
 }
 
+/* ---------- Theme ---------- */
+const mq = window.matchMedia("(prefers-color-scheme: dark)");
+function effective() {
+  const t = document.documentElement.dataset.theme;
+  return t === "dark" || t === "light" ? t : (mq.matches ? "dark" : "light");
+}
+function syncTheme() {
+  const e = effective();
+  document.documentElement.dataset.eff = e;
+  const b = $("#themeBtn");
+  if (b) b.setAttribute("aria-label", e === "dark" ? "Switch to light mode" : "Switch to dark mode");
+}
+$("#themeBtn").addEventListener("click", () => {
+  const next = effective() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem("theme", next); } catch {}
+  syncTheme();
+});
+mq.addEventListener("change", syncTheme);
+syncTheme();
+
 document.body.dataset.page === "home" ? home() : lessonPage();
